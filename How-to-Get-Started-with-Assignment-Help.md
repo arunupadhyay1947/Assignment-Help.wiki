@@ -3,6 +3,8 @@
 
 Is this your story too? Alas, wishful thinking does not yield results, meaningful endeavours do. Many students found their fairy godmothers (and godfathers) in the form of **[online assignment help](https://www.goassignmenthelp.com.au/online-assignment-help-australia/)**.
 
+![Online Assignment Help Australia](https://upload.wikimedia.org/wikipedia/commons/0/09/Dissertation_help.png)
+
 Here are some of the time-tested college secrets on how you can access assignment help wherever and whenever you want:
 
 ## Why will experts help me?
