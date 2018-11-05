@@ -1,6 +1,7 @@
-> I have a very interesting college life. I am in a sports club, star of the student theatre group, and also, a student representative in the placement cell of our college. While the different feathers in my hat have won me several praises and awards (and friends), I often end up wishing I had a fairy godmother who would wave her magic wand and **do my assignment** for me.
+> I have a very interesting college life. I am in a sports club, star of the student theatre group, and also, a student representative in the placement cell of our college. While the different feathers in my hat have won me several praises and awards (and friends), I often end up wishing I had a fairy godmother who would wave her magic wand and **[do my assignment](https://www.goassignmenthelp.com.au/do-my-assignment/)** for me. 
 ***
-Is this your story too? Alas, wishful thinking does not yield results, meaningful endeavours do. Many students found their fairy godmothers (and godfathers) in the form of **online assignment help**.
+
+Is this your story too? Alas, wishful thinking does not yield results, meaningful endeavours do. Many students found their fairy godmothers (and godfathers) in the form of **[online assignment help](https://www.goassignmenthelp.com.au/online-assignment-help-australia/)**.
 
 Here are some of the time-tested college secrets on how you can access assignment help wherever and whenever you want:
 
@@ -25,7 +26,7 @@ Sometimes, teachers allow you to choose your own assignment topic based on the t
 
 Subject experts from across the world can help you write each type of assignment in the appropriate manner and help you in conducting research on your topic based on your academic level.
 
-**Assignment help Australia** experts we talked to shared that a significant number of their students are from abroad. These students are new to the Australian education system and look for assistance to settle down. In such cases, these experts help them by providing them with the templates and assignment examples for reference, help them with picking up the nuances of Australian English, and assist them in understanding the grading systems followed in Australia.
+**[Assignment help](https://www.goassignmenthelp.com.au/) Australia** experts we talked to shared that a significant number of their students are from abroad. These students are new to the Australian education system and look for assistance to settle down. In such cases, these experts help them by providing them with the templates and assignment examples for reference, help them with picking up the nuances of Australian English, and assist them in understanding the grading systems followed in Australia.
 
 Some students need help with the academic writing style and referencing format preferred by their universities. Others seek help in understanding the topic in depth and learning how to apply it to solve the given problem. Assignment help experts can help you with all these things and more. As long as you are sincere and know what kind of assistance you need, you can find any type of support to help you fulfill your academic goals. 
 
